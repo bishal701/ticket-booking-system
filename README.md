@@ -181,5 +181,5 @@ Example:
 - Add deployment configuration and environment-based frontend API URLs.
 - Add a dedicated QR-ticket verification workflow for venue entry.
 
-## Author
+
 
